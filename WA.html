@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="WA.css">
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Weather App</h1>
+        <div class="tab-container">
+            <div class="tab" data-userWeather>Your Weather</div>
+            <div class="tab" data-searchWeather>Search Weather</div>
+        </div>
+        <div class="weather-container">
+            <!-- grant location container-->
+             <div class="sub-container grant-location-container">
+                <img src="https://e7.pngegg.com/pngimages/299/290/png-clipart-location-map-position-s-text-sign-thumbnail.png" width="80" height="80" loading="lazy">
+                <p>Grant Location Access</p>
+                <p>Allow Access To Get Weather information</p>
+                <button class="btn"  data-grantAccess>Grant Access</button>
+             </div>
+             <!-- search form-->
+              <form class="form-container" data-searchForm>
+                <input placeholder="Search for City..." data-searchInput>
+                <button class="btn" type="submit">
+                    <img src="https://w7.pngwing.com/pngs/122/702/png-transparent-blue-application-programming-interface-submit-button-miscellaneous-blue-ring-thumbnail.png" width="30" height="30" loading="lazy">
+                </button>
+              </form>
+              <!--loading screen container-->
+              <div class="sub-container loading-container">
+                <img src="https://boldprintdesign.com/wp-content/plugins/rdv-scroll-load-more/includes/images/loading.gif" width="150" height="150">
+                <p>Loading</p>
+              </div>
+              <!-- show weather info-->
+              <div class="sub-container user-info-container">
+                <!-- city name and Flag-->
+                <div class="name">
+                    <p data-cityName></p>
+                    <img data-countryIcon>
+                </div>
+                <!-- weather description-->
+                <p data-weatherDesc></p>
+                <!--weather Icon-->
+                <img data-weatherIcon>
+                <!--temperature-->
+                <p data-temp></p>
+                <!--3 cards - parameters-->
+                <div class="parameter-container">
+                    <!--card 1-->
+                    <div class="parameter">
+                        <img src="https://png.pngtree.com/png-vector/20190411/ourmid/pngtree-vector-wind-icon-png-image_924484.jpg" width="150" height="150">
+                        <p>Windspeed</p>
+                        <p data-windspeed></p>
+                    </div>
+                    <!--card 2-->
+                    <div class="parameter">
+                        <img src="https://e7.pngegg.com/pngimages/314/726/png-clipart-moisture-computer-icons-humidity-others-desktop-wallpaper-weather-icon.png" width="150" height="150">
+                        <p>Humidity</p>
+                        <p data-humidity></p>
+                    </div>
+                    <div class="parameter">
+                        <img src="https://png.pngtree.com/png-clipart/20190402/ourmid/pngtree-white-cloud-png-material-png-image_896230.jpg" width="150" height="150">
+                        <p>Clouds</p>
+                        <p data-cloudiness></p>
+                    </div>
+                </div>
+              </div>
+        </div>
+    </div>
+    <script src="WA.js"></script>
+</body>
+</html>
